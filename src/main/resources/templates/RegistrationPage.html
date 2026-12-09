@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LoginPage</title>
+    <link rel="stylesheet" href="CSS/RegistrationPageStyle.css">
+</head>
+<body>
+<video autoplay muted loop id="bg-video">
+    <source src="/videos/our-logo.mp4" type="video/mp4">
+  </video>
+    <div class="login-page">
+        <h1>Registration Page <a href="/loginPage" id="page-shifter">Login</a></h1>
+        <form class="form" action="/register" method="post">
+            <div>
+                <h1>Name: </h1>
+                <input type="text" name="name" placeholder="Enter Name..."/>
+            </div>
+            <div>
+                <h1>Email: </h1>
+                <input type="text" name="email" placeholder="Enter Email..."/>
+            </div>
+            <div>
+                <h1>Password: </h1>
+                <input type="password" name="password" placeholder="Enter password..."/>
+            </div>
+            <button type="submit" class="btn">Register</button>
+        </form>
+    </div>
+</body>
+</html>

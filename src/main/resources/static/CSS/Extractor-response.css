@@ -1,0 +1,229 @@
+@charset "UTF-8";
+
+body {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-direction: column;
+	background: linear-gradient(to bottom, #ffffff, #2de5e7);
+	background-repeat:no-repeat;
+	background-size:cover;
+}
+#bg-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;   /* fills the screen without stretching */
+  z-index: -1;         /* sits behind everything else */
+}
+.Container{
+	display: flex;
+	flex-direction: column;
+	width:100%;
+	align-items: center;
+	gap:5px;
+}
+.navbarContainer{
+    height: 9vh;
+    width: 95%;
+    padding: 5px;
+    border-radius: 50px;
+    border:2px solid #00d9ff;
+    box-shadow: 0 0 10px #00d9ff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(0, 30, 70, 0.5);
+}
+
+.logo #logo1{
+	margin-left:10px;
+    height: 60px;
+    width: 60px;
+    border-radius: 50px;
+    
+}
+.menu{
+    width: 50%;
+    padding: 2px;
+    margin-right:10px;
+    display: flex;
+    justify-content:right;
+    gap:20px;
+    align-items: center;
+}
+.menu a{
+    text-decoration: none;
+    font-size: 20px;
+    color: white;
+    transition:all 1s ease;
+}
+.menu a:hover{
+	background: aqua;
+	border-radius:10px;
+	color:black;
+	padding:5px;
+	transform: scale(1.1);
+}
+.bodyContainer{
+	display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+}
+#file[type="file"] {
+	display: none;
+}
+
+#label1 {
+	height: 200px;
+	width: 400px;
+	color: white;
+	border-radius: 12px;
+	border:2px solid #00d9ff;
+	box-shadow: 0 0 20px #00d9ff;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	cursor:rgb(0, 128, 255)er;
+	background: rgba(0, 30, 70, 0.2);
+	
+	
+}
+
+#label1:hover {
+	color: aqua;
+	border: 2px dashed white;
+}
+
+.form-section{
+	width:26%;
+	height:50%;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-direction:column;
+	cursor: pointer;
+}
+
+#submit-div {
+	height: 30%;
+	width:100%;
+	margin: 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-direction: column;
+}
+#submit-button {
+	padding:0;
+	height:40px;
+	width:80%;
+	margin-top:20px;
+	font-size:20px;
+	color:green;
+	background-color:aqua;
+	border-radius:10px;
+	border:o.5px solid #00d9ff;
+	box-shadow: 0 0 10px #00d9ff;
+}
+#submit-button:hover {
+	color: white;
+	background: rgba(0, 30, 70, 0.3);
+}
+#res-img {
+	margin:0;
+	padding:0;
+	height:100px;
+	width:100px;
+	border-radius:20px;
+}
+
+#img-div{
+	width: 70%;
+    height: 10%;
+    margin-top: 2%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: left;
+    flex-direction: column;
+	
+}
+#img-div h4{
+	margin-top:0;
+	margin-bottom:2px;
+}
+.metadata-print-section{
+	width:70%;
+	margin-top:2px; 
+	max-height:250px;
+	overflow-y:auto;
+	border:2px solid #00d9ff;
+	box-shadow: 0 0 10px #00d9ff;
+	background: rgba(0, 30, 70, 0.3);
+	color:white;
+	padding:10px;
+}
+#link-div{
+	margin-top: 12px;
+	height:10%;
+	width:100%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap:5px;
+	flex-direction: row;
+}
+.links{
+	height:5vh;
+	width:30vh;
+	background: white;
+	border-radius:20px;
+	padding: 10px;
+	margin-right:0.8%;
+	box-shadow: 0 0 10px rgba(0, 0, 1, 0.5);
+	text-decoration:none;
+	text-align: center;
+	font-size:25px;
+	color: black;
+	transition:all 1s ease;
+}
+#link-div .links:hover{
+	transform: scale(1.1);
+}
+#img-div{
+	width: 70%;
+    overflow: hidden;
+    white-space: nowrap;
+}
+#img-txt{
+	display: flex;
+    width: max-content;
+    animation: scrollText 12s linear infinite;
+}
+#img-txt h4{
+	flex-shrink: 0;
+    margin: 0;
+    padding-right: 50px;
+
+    animation: changeColor 5s linear infinite;
+}
+/* Seamless right-to-left scrolling */
+@keyframes scrollText {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+/* Color changing */
+@keyframes changeColor {
+    0%   { color: #F5C542; }
+    50%  { color: #FFFFFF; }
+    100% { color: #F5C542; }
+}

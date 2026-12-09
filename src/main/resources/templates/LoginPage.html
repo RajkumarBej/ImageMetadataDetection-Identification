@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LoginPage</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+<video autoplay muted loop id="bg-video">
+    <source src="/videos/our-logo.mp4" type="video/mp4">
+  </video>
+	<div class="container">
+    <div class="login-page">
+    	<h1>Login Page <a href="/register" id="page-shifter">Register </a><a href="/" id="page-shifter">Home</a></h1>
+    	<th:block th:if="${param.error}">
+    	<h3 style="color:red;">Invalid User...!</h3>
+    	</th:block>
+    	<th:block th:if="${param.logout}">
+    	<h3 style="color:green;">Successfully logedout...!</h3>
+    	</th:block>
+        <form class="form" action="/login" method="post">
+            <div>
+                <h1>UserName: </h1>
+                <input type="email" placeholder="Enter Username..." name="username"/>
+            </div>
+            <div>
+                <h1>Password: </h1>
+                <input type="password" placeholder="Enter password..." name="password"/>
+            </div>
+            <button type="submit" class="btn">Submit</button>
+        </form>
+    </div>
+    </div>
+</body>
+</html>

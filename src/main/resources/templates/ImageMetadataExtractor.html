@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Extractor Page</title>
+<link rel="stylesheet" href="CSS/Extractor-request.css">
+</head>
+<body>
+<video autoplay muted loop id="bg-video">
+    <source src="/videos/animation2.mp4" type="video/mp4">
+  </video>
+<div class = "Container">
+<div class="navbarContainer">
+        <div class="logo">
+            <img id="logo1" src="/videos/our-logo2.gif">
+        </div>
+
+        <div class="menu">
+            <a href="/ImageUploadPage">Home</a>
+            <a href="/logout">Logout</a>
+            <a href="/register">Register</a>
+            <a href="/about">About Us</a>
+            <a href="/contact">Contact Us</a>
+        </div>
+</div>
+<div class="bodyContainer">
+<form action="imageUploaded" method="post" enctype="multipart/form-data">
+<input type="file" name="file" id="file"/>
+<label for="file" id="label1">
+<span id="upload-text">UPLOAD AN IMG FILE</span>
+</label>
+<div id="submit-div">
+<input type="submit" value="Submit" id="submit-button">
+</div>
+</form>
+</div>
+</div>
+<script th:src="@{/JSFiles/JSscript-request-page.js}"></script>
+<script>
+  document.getElementById("bg-video").setAttribute("playsinline", "");
+</script>
+</body>
+</html>

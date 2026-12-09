@@ -1,0 +1,122 @@
+@charset "UTF-8";
+
+body {
+	min-height:100vh;
+	display: flex;
+	align-items: center;
+	flex-direction: column;
+	background: linear-gradient(to bottom, #ffffff, #2de5e7);
+	}
+#bg-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;   /* fills the screen without stretching */
+  z-index: -1;         /* sits behind everything else */
+}
+.Container{
+	display: flex;
+	flex-direction: column;
+	width:100%;
+	align-items: center;
+	gap:40px;
+}
+.navbarContainer{
+    height: 9vh;
+    width: 95%;
+    padding: 5px;
+    border-radius: 50px;
+    border:2px solid #00d9ff;
+    box-shadow: 0 0 10px #00d9ff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(0, 30, 70, 0.5);
+}
+
+.logo #logo1{
+	margin-left:10px;
+    height: 60px;
+    width: 60px;
+    border-radius: 50px;
+    
+}
+.menu{
+    width: 50%;
+    padding: 2px;
+    margin-right:10px;
+    display: flex;
+    justify-content:right;
+    gap:20px;
+    align-items: center;
+}
+.menu a{
+    text-decoration: none;
+    font-size: 20px;
+    color: white;
+    transition:all 1s ease;
+}
+.menu a:hover{
+	background: aqua;
+	border-radius:10px;
+	color:black;
+	padding:5px;
+	transform: scale(1.1);
+}
+
+.bodyContainer{
+	display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+#file[type="file"] {
+	display: none;
+}
+
+#label1 {
+	height: 200px;
+	width: 400px;
+	color: white;
+	border-radius: 12px;
+	border:2px solid #00d9ff;
+	box-shadow: 0 0 20px #00d9ff;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	cursor:rgb(0, 128, 255)er;
+	background: rgba(0, 30, 70, 0.2);
+	
+	
+}
+
+#label1:hover {
+	color: aqua;
+	border: 2px dashed white;
+}
+
+#submit-div{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+#submit-button {
+	padding:0;
+	height:40px;
+	width:80%;
+	margin-top:20px;
+	font-size:20px;
+	color:green;
+	background-color:aqua;
+	border-radius:10px;
+	border:o.5px solid #00d9ff;
+	box-shadow: 0 0 10px #00d9ff;
+}
+#submit-button:hover {
+	color: white;
+	background: rgba(0, 30, 70, 0.3);
+}

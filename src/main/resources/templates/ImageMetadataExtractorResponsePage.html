@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Extractor Response Page</title>
+<link rel="stylesheet" href="CSS/Extractor-response.css">
+</head>
+<body>
+<video autoplay muted loop id="bg-video">
+    <source src="/videos/animation2.mp4" type="video/mp4">
+  </video>
+<div class = "Container">
+<div class="navbarContainer">
+        <div class="logo">
+            <img id="logo1" src="/videos/our-logo2.gif">
+        </div>
+
+        <div class="menu">
+            <a href="/ImageUploadPage">Home</a>
+            <a href="/logout">Logout</a>
+            <a href="/register">Register</a>
+            <a href="/about">About Us</a>
+            <a href="/contact">Contact Us</a>
+        </div>
+</div>
+
+<div class="bodyContainer">
+<h2 style="color:red;" th:if="${error != null}"
+   th:text="${error}">
+</h2>
+
+<h2 style="color:white" th:if="${message1 != null}"
+   th:text="${message1}">
+</h2>
+<h2 style="color:red" th:if="${message2 != null}"
+   th:text="${message2}">
+</h2>
+
+<form action="imageUploaded" method="post" enctype="multipart/form-data" class="form-section">
+<input type="file" name="file" id="file"/>
+<label for="file" id="label1">
+<span id="upload-text">UPLOAD AN IMG FILE</span>
+</label>
+<div id="submit-div">
+<input type="submit" value="submit" id="submit-button">
+</div>
+</form>
+
+<div id="img-div">
+<div id="img-txt">
+<h4 th:text="'ABOUT: '+${fileName}"></h4>
+<h4 th:text="'ABOUT: '+${fileName}"></h4>
+</div>
+<!--
+<img th:src="@{'/images/'+${fileName}}" id="res-img">
+-->
+</div>
+
+<div th:utext="${metadata}" class="metadata-print-section"></div>
+
+<div id="link-div">
+<a href="Find-last-loc" class="links">Find Last Location</a>
+<a href="Download-json" class="links">Down load JSON</a>
+<a href="img-test" class="links">AI Generated..?</a>
+<a href="microDetailings" class="links">Micro Details</a>
+</div>
+<h2 th:if="${message != null}"
+   th:text="${message}">
+</h2>
+</div>
+</div>
+<script th:src="@{/JSFiles/JSscript-response-page.js}"></script>
+</body>
+</html>

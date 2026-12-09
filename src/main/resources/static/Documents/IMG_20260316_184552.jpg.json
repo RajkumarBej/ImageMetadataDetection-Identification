@@ -1,0 +1,108 @@
+{
+  "Exif Thumbnail" : {
+    "Thumbnail Length" : "40576 bytes",
+    "Resolution Unit" : "Inch",
+    "Thumbnail Offset" : "1661 bytes",
+    "Compression" : "JPEG (old-style)",
+    "YCbCr Positioning" : "Datum point",
+    "Orientation" : "Top, left side (Horizontal / normal)",
+    "X Resolution" : "72 dots per inch",
+    "Y Resolution" : "72 dots per inch"
+  },
+  "Exif SubIFD" : {
+    "Scene Type" : "Directly photographed image",
+    "Components Configuration" : "YCbCr",
+    "Exif Version" : "2.20",
+    "FlashPix Version" : "1.00",
+    "Sub-Sec Time Original" : "147",
+    "White Balance" : "D65",
+    "Focal Length" : "3.4 mm",
+    "Sensing Method" : "One-chip color area sensor",
+    "Sub-Sec Time Digitized" : "147",
+    "Date/Time Original" : "2026:03:16 18:45:52",
+    "Shutter Speed Value" : "1/19 sec",
+    "Brightness Value" : "3.8",
+    "Color Space" : "sRGB",
+    "F-Number" : "f/2.2",
+    "Focal Length 35" : "25 mm",
+    "Date/Time Digitized" : "2026:03:16 18:45:52",
+    "Sensitivity Type" : "Unknown",
+    "Exposure Program" : "Unknown (0)",
+    "Flash" : "Flash did not fire",
+    "Digital Zoom Ratio" : "1",
+    "Makernote" : "48",
+    "User Comment" : "filter: 0; fileterIntensity: 0.0; filterMask: 0; captureOrientation: 90;\nbrp_mask:0;\nbrp_del_th:null;\nbrp_del_sen:null;\ndelta:null;\nmodule: photo;hw-remosaic: false;touch: (-1.0, -1.0);sceneMode: 8;cct_value: 0;AI_Scene: (-1, -1);aec_lux: 0.0;aec_lux_index: 0;HdrStatus: auto;albedo:  ;confidence:  ;motionLevel: 0;weatherinfo: null;temperature: 41;",
+    "Exposure Time" : "0.05 sec",
+    "Recommended Exposure Index" : "0",
+    "ISO Speed Ratings" : "3013",
+    "Exif Image Width" : "1872 pixels",
+    "Metering Mode" : "Center weighted average",
+    "Exposure Bias Value" : "0 EV",
+    "Max Aperture Value" : "f/2.0",
+    "Exposure Mode" : "Auto exposure",
+    "Scene Capture Type" : "Standard",
+    "Exif Image Height" : "4160 pixels",
+    "Sub-Sec Time" : "147",
+    "White Balance Mode" : "Auto white balance"
+  },
+  "Huffman" : {
+    "Number of Tables" : "4 Huffman tables"
+  },
+  "Exif IFD0" : {
+    "Unknown tag (0x0225)" : "",
+    "Unknown tag (0x0224)" : "0",
+    "Unknown tag (0x0223)" : "0",
+    "Unknown tag (0x0222)" : "0",
+    "Unknown tag (0x0221)" : "0",
+    "Unknown tag (0x0220)" : "0",
+    "Image Description" : "",
+    "Date/Time" : "2026:03:16 18:45:52",
+    "Make" : "vivo",
+    "YCbCr Positioning" : "Datum point",
+    "Image Height" : "4160 pixels",
+    "Orientation" : "Unknown (0)",
+    "X Resolution" : "72 dots per inch",
+    "Image Width" : "1872 pixels",
+    "Resolution Unit" : "Inch",
+    "Model" : "vivo Y28e 5G",
+    "Software" : "MediaTek Camera Application",
+    "Y Resolution" : "72 dots per inch"
+  },
+  "File Type" : {
+    "Detected File Type Long Name" : "Joint Photographic Experts Group",
+    "Detected File Type Name" : "JPEG",
+    "Detected MIME Type" : "image/jpeg",
+    "Expected File Name Extension" : "jpg"
+  },
+  "JPEG" : {
+    "Component 3" : "Cr component: Quantization table 1, Sampling factors 1 horiz/1 vert",
+    "Compression Type" : "Baseline",
+    "Data Precision" : "8 bits",
+    "Number of Components" : "3",
+    "Component 2" : "Cb component: Quantization table 1, Sampling factors 1 horiz/1 vert",
+    "Component 1" : "Y component: Quantization table 0, Sampling factors 2 horiz/2 vert",
+    "Image Height" : "4160 pixels",
+    "Image Width" : "1872 pixels"
+  },
+  "GPS" : {
+    "GPS Processing Method" : "CELLID",
+    "GPS Latitude" : "20° 12' 21.47\"",
+    "GPS Date Stamp" : "2026:03:16",
+    "GPS Version ID" : "2.200",
+    "GPS Latitude Ref" : "N",
+    "GPS Altitude Ref" : "Sea level",
+    "GPS Longitude" : "85° 41' 46.64\"",
+    "GPS Time-Stamp" : "13:15:52.000 UTC",
+    "GPS Longitude Ref" : "E",
+    "GPS Altitude" : "0 metres"
+  },
+  "File" : {
+    "File Size" : "1698124 bytes",
+    "File Modified Date" : "Sun Apr 19 11:46:21 -05:00 2026",
+    "File Name" : "IMG_20260316_184552.jpg"
+  },
+  "Interoperability" : {
+    "Interoperability Version" : "1.00",
+    "Interoperability Index" : "Recommended Exif Interoperability Rules (ExifR98)"
+  }
+}
