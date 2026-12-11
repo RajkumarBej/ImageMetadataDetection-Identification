@@ -2,11 +2,13 @@ package in.su.main.servlets;
 
 import java.io.File;
 import java.io.FileInputStream;
-import java.io.FileOutputStream;
 import java.io.FileWriter;
 import java.io.IOException;
 import java.io.InputStream;
 import java.nio.file.Files;
+import java.nio.file.Path;
+import java.nio.file.Paths;
+import java.nio.file.StandardCopyOption;
 import java.util.HashMap;
 import java.util.Map;
 
@@ -45,30 +47,33 @@ public class MetadataServicesImpl implements MetadataServices {
 		Part uploadedFile;
 		try {
 			uploadedFile = req.getPart("file");
-			String fileName = uploadedFile.getSubmittedFileName();
+			String original = uploadedFile.getSubmittedFileName();
 
-			String uploadPath = "C://Users//surya//eclipse-workspace//SpringBootS3U//src//main//resources//static//images//" + fileName;
-			
-			try (InputStream fileContent = uploadedFile.getInputStream();
-			FileOutputStream fos = new FileOutputStream(uploadPath)) {
-			byte[] buffer = new byte[1024];
-			int bytesRead;
-			while ((bytesRead = fileContent.read(buffer)) != -1) {
-				fos.write(buffer, 0, bytesRead);
-			}
-			
+			if (original == null || original.isBlank()) {
+            model.addAttribute("error", "Please choose an image file.");
+            return;
+        	}
+
+			String safeName = Paths.get(original).getFileName().toString()
+                .replaceAll("[^a-zA-Z0-9._-]", "_");
+
+        	Path dir = Paths.get(System.getProperty("java.io.tmpdir"), "uploads");
+        	Files.createDirectories(dir);
+        	Path target = dir.resolve(System.currentTimeMillis() + "_" + safeName);
+
+			try (InputStream in = uploadedFile.getInputStream()) {
+            Files.copy(in, target, StandardCopyOption.REPLACE_EXISTING);
+        }
+
+        	String uploadPath = target.toString();
 			//calling the function
 			String metadata= metadataToStrngConversion(uploadPath);
 			
 			//storing the metadata to model
 			model.addAttribute("metadata",metadata);
-			model.addAttribute("fileName",fileName);	
+			model.addAttribute("fileName",original);	
 			model.addAttribute("uploadPath",uploadPath);
 		} catch (Exception e) {
-			System.out.println(e);
-		}
-		
-		}catch (Exception e) {
 			System.out.println(e);
 		}
 	}
